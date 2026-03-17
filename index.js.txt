@@ -3,7 +3,7 @@ const http = require('http');
 const PORT = process.env.PORT || 3000;
 
 const server = http.createServer((req, res) => {
-  res.end("Hello from Heroku 🚀");
+  res.end("I deployed my app to Heroku 🚀");
 });
 
 server.listen(PORT, () => {
